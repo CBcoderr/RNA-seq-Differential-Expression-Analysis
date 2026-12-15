@@ -2,6 +2,8 @@
 
 ## Project Overview
 
+![RNA-seq Workflow Overview](images/workflow_overview.png)
+
 This repository contains a Snakemake-based RNA-seq analysis pipeline for identifying differentially expressed genes between wild-type (*WT*) and *snf2* knockout (*snf2Δ*) *Saccharomyces cerevisiae* samples.
 
 The workflow automates quality control, transcript quantification, gene-level count preparation, differential expression analysis, and report generation. It was developed as part of the CGSB Snakemake assignment.
