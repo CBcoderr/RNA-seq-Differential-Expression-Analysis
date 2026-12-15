@@ -1,0 +1,11 @@
+samples: "samples.tsv"
+reads_dir: "data/rnaseq"
+transcriptome: "data/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz"
+fastp:
+  qualified_quality: 20
+  length_required: 30
+salmon:
+  kmer: 31
+deseq2:
+  padj: 0.05
+  lfc_threshold: 0
